@@ -27,6 +27,12 @@
 - Patch Nr. 4: Qcom's DSI Panel Init Function has been Modded.
 - Patch Creator: [Rostislav Lastochkin](https://github.com/remtrik) && [NetuserPRO](https://github.com/NetuserPRO)
 
+### PmicDxe:
+
+- Reason: To disable vibration during UEFI load.
+- Patch: Skipped haptic init routine.
+- Patch Creator: [NetuserPRO](https://github.com/NetuserPRO)
+
 ### UsbConfigDxe:
 
 - Reason: To Make USB Usable in the OS.
