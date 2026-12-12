@@ -29,9 +29,10 @@
 
 ### PmicDxe:
 
-- Reason: To disable vibration during UEFI load.
-- Patch: Skipped haptic init routine.
-- Patch Creator: [NetuserPRO](https://github.com/NetuserPRO)
+- Reason: To disable vibration during UEFI load && Fix loading UEFI with OOS12 FW.
+- Patch Nr. 1: Skipped haptic init routine.
+- Patch Nr. 2: The PMIC Peripheral Disable Call has been Removed.
+- Patch Creator: [NetuserPRO](https://github.com/NetuserPRO) && [Sunflower2333](https://github.com/sunflower2333)
 
 ### UsbConfigDxe:
 
